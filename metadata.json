@@ -1,0 +1,6 @@
+{
+  "name": "ARMAN AGENT",
+  "description": "Offline-first management system for a social media content production agency.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
